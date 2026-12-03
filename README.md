@@ -1,0 +1,56 @@
+# Spring Boot Agent Skills
+
+Free lite skills for coding agents (Claude Code, Cursor, Codex, WorkBuddy, and other
+SKILL.md-compatible clients), plus pointers to the full rehearsal-verified versions
+sold on Agensi and SkillPay.
+
+Every paid skill below passed a rehearsal before listing: a sample project with
+planted bugs/waste/vulnerabilities must be fully caught, and a clean sample must
+score zero false positives.
+
+## Install the free lite skills
+
+With the [skills CLI](https://skills.sh) (Vercel's agent-skills tool):
+
+```bash
+npx skills add brianwang1226/spring-boot-agent-skills
+```
+
+Pick the skills and agents to install to; add `-g` for all projects. Or copy a
+skill folder manually: `.cursor/skills/` (Cursor project), `~/.workbuddy/skills/`
+(WorkBuddy), `.claude/skills/` (Claude Code).
+
+## Free lite skills in this repo
+
+| Skill | What it does |
+|---|---|
+| [spring-boot-test-slice-chooser](skills/spring-boot-test-slice-chooser/SKILL.md) | Picks the cheapest correct test slice (`@WebMvcTest`, `@DataJpaTest`, plain unit test…) for a Spring Boot class |
+| [spring-boot-llm-waste-checklist](skills/spring-boot-llm-waste-checklist/SKILL.md) | Nine-pattern checklist for LLM cost waste in Spring Boot services |
+| [spring-boot-security-checklist](skills/spring-boot-security-checklist/SKILL.md) | Nine-check pre-release security review: SQL injection, hardcoded secrets, Actuator exposure, weak JWT secrets… |
+
+## Full versions (paid, rehearsal-verified)
+
+The lite skills are checklists. The full versions add bundled scanners, scored
+reports, worked fix diffs, and shipped rehearsals you can re-run.
+
+| Skill | Rehearsal result | Agensi | SkillPay （支付宝搜同名） |
+|---|---|---|---|
+| [Spring Boot Code Review](https://www.agensi.io/skills/spring-boot-code-review) | 8 planted bugs, all caught, 0 false positives | $9 | ¥50 |
+| [Spring Boot Unit Test Generator](https://www.agensi.io/skills/spring-boot-unit-test-generator) | 36 tests generated, 8/8 bugs caught, 0 false positives | $9 | ¥50 |
+| [Spring Boot Production Readiness Audit](https://www.agensi.io/skills/spring-boot-production-readiness-audit) | Planted-risk sample 27/100 → hardened 100/100 | $9 | ¥50 |
+| Spring Boot LLM Cost Audit | Waste-planted sample 30/100, 11 findings → clean 100/100 | $9 — Agensi storefront (ti824801016) | ¥50 |
+| Spring Boot Security Audit | Vulnerability-planted sample 10/100, all 9 classes caught → hardened 100/100 | $9 — Agensi storefront (ti824801016) | ¥50 |
+| Spring Boot TDD Workflow | Undisciplined sample 50/100, disciplined 100/100 | $9 — Agensi storefront (ti824801016) | ¥50 |
+| [Git Commit + PR + Changelog Automator](https://www.agensi.io/skills/git-commit-pr-and-changelog-automator) | Sloppy commits rewritten clean, validators green | $5 | ¥35 |
+| Daily Front Page | Daily newspaper front-page generator | $5 — Agensi storefront (ti824801016) | ¥35 |
+
+## Why Spring Boot-specific?
+
+General agent frameworks (e.g. superpowers) enforce process discipline for any
+language. These skills add the Spring Boot layer they don't cover: test slices
+(`@WebMvcTest`, `@DataJpaTest`), MockMvc, Testcontainers, Spring Security and
+Actuator hardening, and scored audit scanners that run against a real project.
+
+## License
+
+Lite skills in this repo: MIT. Paid skills are sold under their storefront terms.
