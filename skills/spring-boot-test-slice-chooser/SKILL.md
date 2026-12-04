@@ -45,4 +45,4 @@ State: (1) chosen slice and why, (2) what to mock vs. keep real, (3) the one ass
 
 ---
 
-*Free lite skill by Brian Wang. The full versions — [Spring Boot Unit Test Generator](https://www.agensi.io/skills/spring-boot-unit-test-generator) (generates the tests; rehearsal: 36 tests caught all 8 planted bugs, 0 false positives) and Spring Boot TDD Workflow (five-gate test-first process with a 0–100 gate checker) — are on Agensi and SkillPay （支付宝搜同名）. All paid skills in this line are rehearsal-verified before listing.*
+*Free lite skill by Brian Wang. The full versions — [Spring Boot Unit Test Generator](https://www.agensi.io/skills/spring-boot-unit-test-generator) (generates the tests; rehearsal: 36 tests caught all 8 planted bugs, 0 false positives) and [Spring Boot TDD Workflow](https://www.agensi.io/skills/spring-boot-tdd-workflow) (five-gate test-first process with a 0–100 gate checker) — are on Agensi and SkillPay （支付宝搜同名）. All paid skills in this line are rehearsal-verified before listing.*
