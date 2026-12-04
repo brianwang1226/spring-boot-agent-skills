@@ -39,4 +39,4 @@ hardcoded.
 
 ---
 
-*Free lite skill by Brian Wang. The full Spring Boot Security Audit — a scored audit (0–100) with a bundled scanner that finds these patterns automatically, severity triage with false-positive guidance, worked fix diffs, and a shipped rehearsal (vulnerability-planted sample scored 10/100 with all nine classes caught, hardened sample 100/100 with zero false positives) — is the full version on Agensi and SkillPay （支付宝搜同名）.*
+*Free lite skill by Brian Wang. The full Spring Boot Security Audit — a scored audit (0–100) with a bundled scanner that finds these patterns automatically, severity triage with false-positive guidance, worked fix diffs, and a shipped rehearsal (vulnerability-planted sample scored 10/100 with all nine classes caught, hardened sample 100/100 with zero false positives) — is the full version on [Agensi](https://www.agensi.io/skills/spring-boot-security-audit-scored-scan-real-fixes) and SkillPay （支付宝搜同名）.*
