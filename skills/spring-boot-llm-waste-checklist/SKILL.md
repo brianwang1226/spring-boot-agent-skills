@@ -37,4 +37,4 @@ highest-multiplier fix to do first.
 
 ---
 
-*Free lite skill by Brian Wang. The full Spring Boot LLM Cost Audit — a scored audit (0–100) with a bundled scanner that finds these patterns automatically, estimates savings at your own provider rate, and ships its rehearsal (waste-planted sample scored 30/100 with 11 findings, clean sample 100/100) — is on Agensi (storefront: ti824801016) and SkillPay （支付宝搜同名）.*
+*Free lite skill by Brian Wang. The full Spring Boot LLM Cost Audit — a scored audit (0–100) with a bundled scanner that finds these patterns automatically, estimates savings at your own provider rate, and ships its rehearsal (waste-planted sample scored 30/100 with 11 findings, clean sample 100/100) — is on [Agensi](https://www.agensi.io/skills/spring-boot-llm-cost-audit) and SkillPay （支付宝搜同名）.*
