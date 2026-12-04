@@ -38,11 +38,11 @@ reports, worked fix diffs, and shipped rehearsals you can re-run.
 | [Spring Boot Code Review](https://www.agensi.io/skills/spring-boot-code-review) | 8 planted bugs, all caught, 0 false positives | $9 | ¥50 |
 | [Spring Boot Unit Test Generator](https://www.agensi.io/skills/spring-boot-unit-test-generator) | 36 tests generated, 8/8 bugs caught, 0 false positives | $9 | ¥50 |
 | [Spring Boot Production Readiness Audit](https://www.agensi.io/skills/spring-boot-production-readiness-audit) | Planted-risk sample 27/100 → hardened 100/100 | $9 | ¥50 |
-| Spring Boot LLM Cost Audit | Waste-planted sample 30/100, 11 findings → clean 100/100 | $9 — Agensi storefront (ti824801016) | ¥50 |
-| Spring Boot Security Audit | Vulnerability-planted sample 10/100, all 9 classes caught → hardened 100/100 | $9 — Agensi storefront (ti824801016) | ¥50 |
-| Spring Boot TDD Workflow | Undisciplined sample 50/100, disciplined 100/100 | $9 — Agensi storefront (ti824801016) | ¥50 |
+| [Spring Boot LLM Cost Audit](https://www.agensi.io/skills/spring-boot-llm-cost-audit) | Waste-planted sample 30/100, 11 findings → clean 100/100 | $9 | ¥50 |
+| [Spring Boot Security Audit](https://www.agensi.io/skills/spring-boot-security-audit-scored-scan-real-fixes) | Vulnerability-planted sample 10/100, all 9 classes caught → hardened 100/100 | $9 | ¥50 |
+| [Spring Boot TDD Workflow](https://www.agensi.io/skills/spring-boot-tdd-workflow) | Undisciplined sample 50/100, disciplined 100/100 | $9 | ¥50 |
 | [Git Commit + PR + Changelog Automator](https://www.agensi.io/skills/git-commit-pr-and-changelog-automator) | Sloppy commits rewritten clean, validators green | $5 | ¥35 |
-| Daily Front Page | Daily newspaper front-page generator | $5 — Agensi storefront (ti824801016) | ¥35 |
+| [Daily Front Page](https://www.agensi.io/skills/daily-front-page) | Daily newspaper front-page generator | $5 | ¥35 |
 
 ## Why Spring Boot-specific?
 
