@@ -39,7 +39,7 @@ reports, worked fix diffs, and shipped rehearsals you can re-run.
 | [Spring Boot Unit Test Generator](https://www.agensi.io/skills/spring-boot-unit-test-generator) | 36 tests generated, 8/8 bugs caught, 0 false positives | $9 | ¥50 |
 | [Spring Boot Production Readiness Audit](https://www.agensi.io/skills/spring-boot-production-readiness-audit) | Planted-risk sample 27/100 → hardened 100/100 | $9 | ¥50 |
 | [Spring Boot LLM Cost Audit](https://www.agensi.io/skills/spring-boot-llm-cost-audit) | Waste-planted sample 30/100, 11 findings → clean 100/100 | $9 | ¥50 |
-| [Spring Boot Security Audit](https://www.agensi.io/skills/spring-boot-security-audit-scored-scan-real-fixes) | Vulnerability-planted sample 10/100, all 9 classes caught → hardened 100/100 | $9 | ¥50 |
+| [Spring Boot Security Audit](https://www.agensi.io/skills/spring-boot-security-audit-scored-scan-real-fixes) | Vulnerability-planted sample 0/100, 36 findings, all 19 classes caught → hardened 100/100 | $9 | ¥50 |
 | [Spring Boot TDD Workflow](https://www.agensi.io/skills/spring-boot-tdd-workflow) | Undisciplined sample 50/100, disciplined 100/100 | $9 | ¥50 |
 | [Git Commit + PR + Changelog Automator](https://www.agensi.io/skills/git-commit-pr-and-changelog-automator) | Sloppy commits rewritten clean, validators green | $5 | ¥35 |
 | [Daily Front Page](https://www.agensi.io/skills/daily-front-page) | Daily newspaper front-page generator | $5 | ¥35 |
