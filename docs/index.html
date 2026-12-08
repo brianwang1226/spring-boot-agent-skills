@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spring Boot Agent Skills — Rehearsal-Verified Skills for Coding Agents</title>
+<meta name="description" content="Rehearsal-verified agent skills for Spring Boot developers: code review, unit tests, security audit, TDD workflow, production readiness and LLM cost audit. Free lite skills on GitHub; full versions on Agensi and Alipay SkillPay.">
+<link rel="canonical" href="https://brianwang1226.github.io/spring-boot-agent-skills/">
+<meta property="og:title" content="Spring Boot Agent Skills — Rehearsal-Verified Skills for Coding Agents">
+<meta property="og:description" content="Every skill passes a planted-bug rehearsal before listing: the planted sample must be fully caught, the clean sample must score zero false positives. Free lite skills included.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianwang1226.github.io/spring-boot-agent-skills/">
+<meta name="twitter:card" content="summary">
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans SC",sans-serif;margin:0;color:#1a1a1a;background:#fafafa;line-height:1.6}
+  main{max-width:880px;margin:0 auto;padding:32px 20px 64px}
+  h1{font-size:1.9rem;line-height:1.25;margin:.2em 0}
+  h2{font-size:1.25rem;margin-top:2em;border-bottom:2px solid #6db33f;padding-bottom:.3em}
+  .sub{color:#444}
+  code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+  pre{background:#111;color:#d6ffd6;padding:14px 16px;border-radius:8px;overflow-x:auto}
+  table{border-collapse:collapse;width:100%;font-size:.92rem}
+  th,td{border:1px solid #ddd;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#eef6e6}
+  a{color:#2f6f1e}
+  .badge{display:inline-block;background:#6db33f;color:#fff;border-radius:4px;padding:1px 8px;font-size:.8rem}
+  .note{background:#fff8e1;border:1px solid #e6c860;border-radius:8px;padding:12px 16px}
+  footer{color:#666;font-size:.85rem;margin-top:3em}
+</style>
+</head>
+<body>
+<main>
+<p><span class="badge">Free lite skills inside</span></p>
+<h1>Spring Boot Agent Skills</h1>
+<p class="sub">Rehearsal-verified skills for coding agents (Claude Code, Cursor, Codex, WorkBuddy and other SKILL.md-compatible clients), built for the Spring Boot layer general frameworks don't cover: test slices, MockMvc, Spring Security and Actuator hardening, and scored audit scanners that run against a real project.</p>
+<p class="sub">给 Spring Boot 开发者的智能体技能：每个技能上架前都过演练——埋了坑的样本必须全抓出，干净样本必须零误报。</p>
+
+<h2>Install the free lite skills</h2>
+<pre>npx skills add brianwang1226/spring-boot-agent-skills</pre>
+<p>Three free lite skills: <strong>test-slice-chooser</strong> (cheapest correct test slice for a class), <strong>llm-waste-checklist</strong> (nine LLM cost-waste patterns), <strong>security-checklist</strong> (pre-release security review). Or copy a skill folder into <code>.cursor/skills/</code>, <code>~/.workbuddy/skills/</code> or <code>.claude/skills/</code>.</p>
+
+<h2>Full versions (paid, rehearsal-verified)</h2>
+<p>The lite skills are checklists. The full versions add bundled scanners, scored reports, worked fix diffs, and shipped rehearsals you can re-run. Prices: Agensi (USD) or Alipay SkillPay （支付宝搜同名，人民币）.</p>
+<table>
+<tr><th>Skill</th><th>Rehearsal result</th><th>Agensi</th><th>SkillPay</th></tr>
+<tr><td><a href="https://www.agensi.io/skills/spring-boot-code-review">Spring Boot Code Review</a></td><td>8 planted bugs, all caught, 0 false positives</td><td>$9</td><td>¥50</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/spring-boot-unit-test-generator">Spring Boot Unit Test Generator</a></td><td>36 tests generated, 8/8 bugs caught, 0 false positives</td><td>$9</td><td>¥50</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/spring-boot-production-readiness-audit">Spring Boot Production Readiness Audit</a></td><td>Planted-risk sample 27/100 → hardened 100/100</td><td>$9</td><td>¥50</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/spring-boot-llm-cost-audit">Spring Boot LLM Cost Audit</a></td><td>Waste-planted sample 30/100, 11 findings → clean 100/100</td><td>$9</td><td>¥50</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/spring-boot-security-audit-scored-scan-real-fixes">Spring Boot Security Audit</a></td><td>Vulnerability-planted sample 0/100, 36 findings, all 19 classes caught → hardened 100/100</td><td>$9</td><td>¥50</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/spring-boot-tdd-workflow">Spring Boot TDD Workflow</a></td><td>Undisciplined sample 50/100, disciplined 100/100 (five-gate test-first workflow)</td><td>$9</td><td>¥50</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/git-commit-pr-and-changelog-automator">Git Commit + PR + Changelog Automator</a></td><td>Sloppy commits rewritten clean, validators green</td><td>$5</td><td>¥35</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/daily-front-page">Daily Front Page</a></td><td>Daily newspaper front-page generator</td><td>$5</td><td>¥35</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/ai-visibility-audit-aeo-geo-which-brands-ai-recommends">AI Visibility Audit (AEO/GEO)</a></td><td>Demo scan: 863 stored answers, 41% brand visibility, 21-action fix plan; scan cost ≈ $1.12 (50 questions × 6 engines)</td><td>$9</td><td>¥50</td></tr>
+<tr><td><a href="https://www.agensi.io/skills/local-moe-coding-agent-deployment-run-552b-models-on-one-pc">Local MoE Coding Agent Deployment — Run 552B Models on One PC</a></td><td>6 synthetic hardware profiles graded correctly (flagship / entry / Junie fast lane / not-qualified); generated build &amp; serve commands match upstream docs verbatim; mock benchmark verified — real 552B inference not run locally (no NVIDIA hardware), all speeds source-labeled</td><td>$9</td><td>¥50</td></tr>
+</table>
+
+<h2>New: Local MoE Coding Agent Deployment</h2>
+<div class="note">
+<p><strong>Status:</strong> live on Agensi since Dec 8, 2026 — <a href="https://www.agensi.io/skills/local-moe-coding-agent-deployment-run-552b-models-on-one-pc">Local MoE Coding Agent Deployment—Run 552B Models on One PC</a> ($9). Also submitted to Alipay SkillPay as 「本地大模型编程 Agent 部署调优」 (¥50 buyout). （状态：12 月 8 日已在 Agensi 上线 $9；SkillPay 同名 ¥50 买断。）</p>
+<p>Run frontier MoE models — DeepSeek-V4.1-Flash (552B), GLM-5.3-Flash (320B), Qwen3.8-Flash-Next (125B), Qwen4-35B-A3B — as a local coding agent on one gaming PC, zero API fees, code never leaving the machine. Two routes: the open-source Xolotl engine (experts tiered across VRAM/RAM/NVMe, OpenAI- and Anthropic-compatible API), and a Windows fast lane via JetBrains Junie Local (16GB VRAM + 16GB RAM runs Inkling-2-Mini at 500K context; 75.7 tok/s decode at 384K context, JetBrains-measured). Includes a hardware probe that grades your machine and labels every speed figure by source (upstream-measured, community-measured, JetBrains-measured, or estimate), a config generator for Cursor / Claude Code, and a benchmark script. Upstream-measured on RTX 4090 + 110GB RAM: DeepSeek-V4.1-Flash 32.6 tok/s on agent tasks; Qwen4-35B-A3B 207–217 tok/s. Requirements: Xolotl route — NVIDIA GPU ≥12GB VRAM, ≥32GB RAM, NVMe, Linux; Junie lane — Windows 10 build 19041+, NVIDIA driver 581+, ≥16GB VRAM + ≥16GB RAM. Figures verified 2026-12-07; model weights download separately from their official repositories.</p>
+</div>
+
+<h2>How the rehearsal works</h2>
+<p>Every paid skill ships with the rehearsal it passed: a sample project with planted bugs, waste or vulnerabilities that the skill must fully catch, and a clean sample that must score zero false positives. The Security Audit's scanner, for example, is graded by 19 rule classes with per-rule caps and a FAIL/WARN/PASS gate — the planted sample scores 0/100 with all 19 classes firing, the hardened sample 100/100. If a skill can't pass its own rehearsal, it doesn't get listed.</p>
+<p>方法：先做埋坑样本，技能必须全抓；再做干净版，必须零误报。过不了自己的演练，就不上架。</p>
+
+<h2>FAQ</h2>
+<p><strong>Which agents do these work with?</strong> Any SKILL.md-compatible client — Claude Code, Cursor, Codex, WorkBuddy and others. The free lite skills install with the skills CLI above.</p>
+<p><strong>Does the Security Audit check dependency CVEs (e.g. Log4j versions)?</strong> No. It audits the code/config layer — 19 pattern classes such as MyBatis <code>${}</code> injection, Actuator exposure, weak JWT secrets and disabled TLS verification. Dependency CVE scanning is a different tool's job; this covers the half CVE tools can't see.</p>
+<p><strong>How do I buy from China?</strong> Search the same skill name on Alipay SkillPay （支付宝 SkillPay 搜同名）, ¥35–50 buyout.</p>
+
+<footer>Spring Boot Agent Skills by brianwang1226 · Free lite skills: MIT · Paid skills sold under their storefront terms · Page updated 2026-12-08</footer>
+</main>
+</body>
+</html>
