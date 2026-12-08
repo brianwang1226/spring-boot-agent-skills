@@ -43,6 +43,8 @@ reports, worked fix diffs, and shipped rehearsals you can re-run.
 | [Spring Boot TDD Workflow](https://www.agensi.io/skills/spring-boot-tdd-workflow) | Undisciplined sample 50/100, disciplined 100/100 | $9 | ¥50 |
 | [Git Commit + PR + Changelog Automator](https://www.agensi.io/skills/git-commit-pr-and-changelog-automator) | Sloppy commits rewritten clean, validators green | $5 | ¥35 |
 | [Daily Front Page](https://www.agensi.io/skills/daily-front-page) | Daily newspaper front-page generator | $5 | ¥35 |
+| [AI Visibility Audit (AEO/GEO)](https://www.agensi.io/skills/ai-visibility-audit-aeo-geo-which-brands-ai-recommends) | Demo scan: 863 stored answers, 41% brand visibility, 21-action fix plan; scan cost ≈ $1.12 (50 questions × 6 engines) | $9 | ¥50 |
+| [Local MoE Coding Agent Deployment — Run 552B Models on One PC](https://www.agensi.io/skills/local-moe-coding-agent-deployment-run-552b-models-on-one-pc) | 6 synthetic hardware profiles graded correctly (flagship / entry / Junie fast lane / not-qualified); generated build & serve commands match upstream docs verbatim; mock benchmark verified — real 552B inference not run locally (no NVIDIA hardware), all speeds source-labeled | $9 | ¥50 |
 
 ## Why Spring Boot-specific?
 
