@@ -7,6 +7,11 @@ sold on Agensi and SkillPay.
 Every paid skill below passed a rehearsal before listing: a sample project with
 planted bugs/waste/vulnerabilities must be fully caught, and a clean sample must
 score zero false positives.
+## Quick start
+
+1. Install the free lite skills below.
+2. Open a Spring Boot project and run a skill.
+
 
 ## Install the free lite skills
 
