@@ -7,11 +7,6 @@ sold on Agensi and SkillPay.
 Every paid skill below passed a rehearsal before listing: a sample project with
 planted bugs/waste/vulnerabilities must be fully caught, and a clean sample must
 score zero false positives.
-## Quick start
-
-1. Install the free lite skills below.
-2. Open a Spring Boot project and run a skill.
-
 
 ## Install the free lite skills
 
@@ -32,6 +27,7 @@ skill folder manually: `.cursor/skills/` (Cursor project), `~/.workbuddy/skills/
 | [spring-boot-test-slice-chooser](skills/spring-boot-test-slice-chooser/SKILL.md) | Picks the cheapest correct test slice (`@WebMvcTest`, `@DataJpaTest`, plain unit test…) for a Spring Boot class |
 | [spring-boot-llm-waste-checklist](skills/spring-boot-llm-waste-checklist/SKILL.md) | Nine-pattern checklist for LLM cost waste in Spring Boot services |
 | [spring-boot-security-checklist](skills/spring-boot-security-checklist/SKILL.md) | Nine-check pre-release security review: SQL injection, hardcoded secrets, Actuator exposure, weak JWT secrets… |
+| [spring-boot-pq-migration-checklist](skills/spring-boot-pq-migration-checklist/SKILL.md) | Post-quantum migration self-check mapped to NSA PP-26-4956's six actions: TLS hybrid key exchange, certificate/JWT keys, JDK & Bouncy Castle gates |
 
 ## Full versions (paid, rehearsal-verified)
 
@@ -50,7 +46,7 @@ reports, worked fix diffs, and shipped rehearsals you can re-run.
 | [Daily Front Page](https://www.agensi.io/skills/daily-front-page) | Daily newspaper front-page generator | $5 | ¥35 |
 | [AI Visibility Audit (AEO/GEO)](https://www.agensi.io/skills/ai-visibility-audit-aeo-geo-which-brands-ai-recommends) | Demo scan: 863 stored answers, 41% brand visibility, 21-action fix plan; scan cost ≈ $1.12 (50 questions × 6 engines) | $9 | ¥50 |
 | [Local MoE Coding Agent Deployment — Run 552B Models on One PC](https://www.agensi.io/skills/local-moe-coding-agent-deployment-run-552b-models-on-one-pc) | 6 synthetic hardware profiles graded correctly (flagship / entry / Junie fast lane / not-qualified); generated build & serve commands match upstream docs verbatim; mock benchmark verified — real 552B inference not run locally (no NVIDIA hardware), all speeds source-labeled | $9 | ¥50 |
-| [Spring Boot Post-Quantum Migration Audit (NSA 2026)](https://www.agensi.io/skills/spring-boot-post-quantum-migration-audit-nsa-2026) | Dual-layer PQC audit (kexdoctor machine layer + Java layer: TLS config, keystores, JWT, JDK/Bouncy Castle gates); planted vulnerable sample 18/100 FAIL with every item caught, hardened sample 93/100 PASS with zero false now/next findings; findings mapped to NSA PP-26-4956's six actions | $9 | ¥50 (in review) |
+| [Spring Boot Post-Quantum Migration Audit (NSA 2026)](https://www.agensi.io/skills/spring-boot-post-quantum-migration-audit-nsa-2026) | Dual-layer PQC audit (kexdoctor machine layer + Java layer: TLS config, keystores, JWT, JDK/Bouncy Castle gates); planted vulnerable sample 18/100 FAIL with every item caught, hardened sample 93/100 PASS with zero false now/next findings; findings mapped to NSA PP-26-4956's six actions | $9 | ¥50 |
 
 ## Why Spring Boot-specific?
 
