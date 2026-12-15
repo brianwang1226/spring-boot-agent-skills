@@ -1,5 +1,7 @@
 # Spring Boot Agent Skills
 
+[简体中文](README.zh-CN.md)
+
 Free lite skills for coding agents (Claude Code, Cursor, Codex, WorkBuddy, and other
 SKILL.md-compatible clients), plus pointers to the full rehearsal-verified versions
 sold on Agensi and SkillPay.
@@ -58,3 +60,28 @@ Actuator hardening, and scored audit scanners that run against a real project.
 ## License
 
 Lite skills in this repo: MIT. Paid skills are sold under their storefront terms.
+
+## Try the decision table offline
+
+From the repository root, run the following with Python 3.9+ and no dependencies.
+
+```sh
+python3 examples/slices.py controller
+python3 examples/slices.py dialect
+python3 -m unittest discover -s tests -v
+```
+
+The example searches the test goals in the shipped Markdown table. Compare
+the MVC recommendation for controller validation with the real database
+required for dialect-specific queries. The tests cover skill metadata,
+Chinese catalog links and representative lookups. They do not invoke an LLM
+or start Spring Boot.
+
+To try the skill in Codex, copy the folder
+`skills/spring-boot-test-slice-chooser` into your project's `.agents/skills/`,
+start a new session and ask:
+
+> Use spring-boot-test-slice-chooser for a Spring Boot 3.4 MVC order endpoint.
+> How can I verify that invalid input returns 400 while isolating the service?
+
+Expect `@WebMvcTest`, `MockMvc` and a service double via `@MockitoBean`.
