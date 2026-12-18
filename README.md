@@ -85,12 +85,3 @@ start a new session and ask:
 > How can I verify that invalid input returns 400 while isolating the service?
 
 Expect `@WebMvcTest`, `MockMvc` and a service double via `@MockitoBean`.
-
-## Third-party bundled skill (backup)
-
-`third-party/muse-xkit/` bundles **muse-xkit** by Jonnyhlkw (MIT,
-https://github.com/Jonnyhlkw/muse-xkit) — login-free read-only X access for
-agents. It is not an original skill of this repo and is not sold; it is kept
-here so it can be restored in one step after a Muse reset. See
-`third-party/muse-xkit/README.md` for restore steps and the required safe
-configuration (`run.sh` wrapper).
